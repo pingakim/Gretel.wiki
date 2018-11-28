@@ -10,12 +10,15 @@
 2. Group : com.hanzel / Artifact : gretel / Type : Gradle Project / Java version : 11 입력 후 Next  
 3. Web - Web / SQL - MySQL, MyBatis 선택 후 Next  
 4. application.properties에 아래 내용 추가
+```properties
 spring.jpa.hibernate.ddl-auto=create
 spring.datasource.url=jdbc:mysql://rds-mysql-10mintutorial.cq29kb8b6fja.ap-northeast-2.rds.amazonaws.com:3306/db_example
 spring.datasource.username=springuser
 spring.datasource.password=ThePassword
+```
 5. MainController.java 생성 및 아래 내용 입력
-> package com.hansel.gretel.main;
+```java
+package com.hansel.gretel.main;
 
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
@@ -27,3 +30,4 @@ public class MainController {
         return "aaa";
     }
 }
+```
