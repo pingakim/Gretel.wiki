@@ -4,3 +4,13 @@
 * Git commit 가지고 놀기 - http://learngitbranching.js.org/
 * Git 백과 - https://www.atlassian.com/git/tutorials
 * markdown - https://github.com/wookeeda/document/blob/master/MarkDown_%EC%A0%95%EB%A6%AC.md
+
+# 2. 개발 Setting
+Create New Project > Spring Initializr > project SDK 선택 후 Next  
+Group : com.hanzel / Artifact : gretel / Type : Gradle Project / Java version : 11 입력 후 Next  
+Web - Web / SQL - MySQL, MyBatis 선택 후 Next  
+  
+spring.jpa.hibernate.ddl-auto=create
+spring.datasource.url=jdbc:mysql://rds-mysql-10mintutorial.cq29kb8b6fja.ap-northeast-2.rds.amazonaws.com:3306/db_example
+spring.datasource.username=springuser
+spring.datasource.password=ThePassword
