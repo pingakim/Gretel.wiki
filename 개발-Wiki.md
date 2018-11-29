@@ -8,7 +8,7 @@
 
 # 2. 개발 Setting
 1. Create New Project > Spring Initializr > project SDK 선택 후 Next  
-2. Group : com.hanzel / Artifact : gretel / Type : Gradle Project / Java version : 11 입력 후 Next  
+2. Group : com.hansel / Artifact : gretel / Type : Gradle Project / Java version : 11 입력 후 Next  
 3. Web - Web / SQL - MySQL, MyBatis 선택 후 Next  
 4. application.properties에 아래 내용 추가 (url은 개인AWS 주소로 변경하기)
 ```properties
