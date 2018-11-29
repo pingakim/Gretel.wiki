@@ -4,6 +4,7 @@
 * Git commit 가지고 놀기 - http://learngitbranching.js.org/
 * Git 백과 - https://www.atlassian.com/git/tutorials
 * markdown - https://github.com/wookeeda/document/blob/master/MarkDown_%EC%A0%95%EB%A6%AC.md
+* AWS MySQL 생성하기 - https://aws.amazon.com/ko/getting-started/tutorials/create-mysql-db/
 
 # 2. 개발 Setting
 1. Create New Project > Spring Initializr > project SDK 선택 후 Next  
