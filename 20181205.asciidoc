@@ -1,0 +1,10 @@
+숙제 1. vue 실행해보기 (아래 링크 참고)
+https://kimyhcj.tistory.com/m/233?category=537761
+
+숙제 2. 오늘의 키워드 (2개씩 골라서 5분 내외) : 앞으로 계속~~ 
+npm&yarn
+webpack
+vue-cli
+jpa&orm&hibernate
+eslint
+docker
