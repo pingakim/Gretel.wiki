@@ -13,7 +13,7 @@
 4. application.properties에 아래 내용 추가 (url은 개인AWS 주소로 변경하기)
 ```properties
 spring.jpa.hibernate.ddl-auto=create
-spring.datasource.url=jdbc:mysql://rds-mysql-10mintutorial.cq29kb8b6fja.ap-northeast-2.rds.amazonaws.com:3306/db_example
+spring.datasource.url=jdbc:mysql://db_url
 spring.datasource.username=springuser
 spring.datasource.password=ThePassword
 ```
