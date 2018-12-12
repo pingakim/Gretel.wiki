@@ -1,5 +1,6 @@
 # 1. 참고사이트
 * Springboot - https://spring.io/guides
+* Vue.js 설치하기 - https://kr.vuejs.org/v2/guide/installation.html
 * Git 튜토리얼 이지 - https://www.katacoda.com/courses/git
 * Git commit 가지고 놀기 - http://learngitbranching.js.org/
 * Git 백과 - https://www.atlassian.com/git/tutorials
@@ -32,3 +33,5 @@ public class MainController {
     }
 }
 ```
+
+# 3. IT 용어집
