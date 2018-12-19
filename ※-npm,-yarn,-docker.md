@@ -17,6 +17,8 @@ $ vue init <template-name> <project-name>
   
 vue-cli 를 통해 큰 어려움없이 개발환경을 세팅할 수 있고, 실행까지 할 수 있게 됐습니다. 여기에는 또 멋진 기능이 있는데, 소스코드를 수정하면 자동으로 화면이 갱신됩니다. 단순히 갱신이 아니라 HMR(핫 모듈 리로딩)을 지원하기 때문에, 데이터의 변화없이 화면단이 교체됩니다.
 
+---
+
 ## docker
 참고사이트 - https://subicura.com/2017/01/19/docker-guide-for-beginners-1.html  
 튜토리얼 - https://blog.nacyot.com/articles/2014-01-27-easy-deploy-with-docker/  
