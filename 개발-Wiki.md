@@ -19,18 +19,5 @@ spring.datasource.url=jdbc:mysql://db_url
 spring.datasource.username=springuser
 spring.datasource.password=ThePassword
 ```
-5. MainController.java 생성 및 아래 내용 입력
-```java
-package com.hansel.gretel.main;
-
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
-
-@RestController
-public class MainController {
-    @RequestMapping("/")
-    public String index() {
-        return "Hello World!";
-    }
-}
-```
+5. Node.js 설치
+6. https://kimyhcj.tistory.com/m/233?category=537761
