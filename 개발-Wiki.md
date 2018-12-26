@@ -20,4 +20,5 @@ spring.datasource.username=springuser
 spring.datasource.password=ThePassword
 ```
 5. Node.js 설치
-6. https://kimyhcj.tistory.com/m/233?category=537761
+6. 프로젝트 폴더 위치로 이동해 cmd에서 npm install vue-cli -g 입력해서 vue-cli 설치
+7. intelliJ 콘솔에서 프로젝트 폴더 위치로 이동해 vue init webpack frontend 
