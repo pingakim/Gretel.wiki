@@ -21,4 +21,8 @@ spring.datasource.password=ThePassword
 ```
 5. Node.js 설치
 6. 프로젝트 폴더 위치로 이동해 cmd에서 npm install vue-cli -g 입력해서 vue-cli 설치
-7. intelliJ 콘솔에서 프로젝트 폴더 위치로 이동해 vue init webpack frontend 
+7. 같은 위치에서 vue init webpack frontend 입력해서 프로젝트 생성
+8. frontend > config > index.js 파일 중 build : {...} 부분의 index와 assetsRoot을 다음과 같이 수정
+```
+index : ... __dirname, '../../src/main/resources/static/index.html')
+assetsRoot : ... __dirname, '../../src/main/resources/static'
