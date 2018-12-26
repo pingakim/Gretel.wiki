@@ -36,7 +36,7 @@ assetsRoot : ... __dirname, '../../src/main/resources/static')
 ```
 1) RDS 대시보드 > 인스턴스 > 보안그룹 클릭  
 2) 인바운드 탭 클릭  
-3)  편집 버튼 클릭  
+3) 편집 버튼 클릭  
 4) 규칙 추가  
 5) 유형 : MYSQL/Aurora  
    (프로토콜 : TCP, 포트 범위 : 3306)  
