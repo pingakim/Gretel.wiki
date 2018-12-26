@@ -6,6 +6,7 @@
 * Git 백과 - https://www.atlassian.com/git/tutorials
 * markdown - https://github.com/wookeeda/document/blob/master/MarkDown_%EC%A0%95%EB%A6%AC.md
 * AWS MySQL 생성하기 - https://aws.amazon.com/ko/getting-started/tutorials/create-mysql-db/
+* Spring + Vue.js + Mybatis 연동하기 - https://kimyhcj.tistory.com/m/233?category=537761
 
 # 2. 개발 Setting
 1. Create New Project > Spring Initializr > project SDK 선택 후 Next  
