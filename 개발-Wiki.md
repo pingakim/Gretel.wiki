@@ -25,4 +25,6 @@ spring.datasource.password=ThePassword
 8. frontend > config > index.js 파일 중 build : {...} 부분의 index와 assetsRoot을 다음과 같이 수정
 ```
 index : ... __dirname, '../../src/main/resources/static/index.html')
-assetsRoot : ... __dirname, '../../src/main/resources/static'
+assetsRoot : ... __dirname, '../../src/main/resources/static')
+```
+9. npm run dev 실행하면 frontend 에 있는 파일을 webpack이 .vue 파일로 만들어줌(?)
