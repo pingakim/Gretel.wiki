@@ -30,7 +30,7 @@ assetsRoot : ... __dirname, '../../src/main/resources/static')
 9. npm run dev 실행하면 frontend 에 있는 파일을 webpack이 .vue 파일로 만들어줌(?)
 
 # 3. AWS 관련
-* AWS RDS 왜 할 때마다 다시 들어오면 안 될까? (10006 에러)  
+* AWS RDS 왜 장소 바꿔서 다시 접근하면 안 될까? (10006 에러)  
 -> 접근하는 IP가 바뀌었기 때문  
 -> 로컬 PC에서 DB에 접근할 수 있도록 AWS에서 인바운드를 추가해주자  
 
