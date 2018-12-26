@@ -33,6 +33,7 @@ assetsRoot : ... __dirname, '../../src/main/resources/static')
 1. AWS RDS 왜 장소 바꿔서 다시 접근하면 안 될까? (MySQL Workbench 10006 에러 발생)  
  -> 접근하는 IP가 바뀌었기 때문  
  -> 로컬 PC에서 DB에 접근할 수 있도록 AWS에서 인바운드를 추가해주자  
+```
 1) RDS 대시보드 > 인스턴스 > 보안그룹 클릭  
 2) 인바운드 탭 클릭  
 3)  편집 버튼 클릭  
@@ -41,3 +42,4 @@ assetsRoot : ... __dirname, '../../src/main/resources/static')
    (프로토콜 : TCP, 포트 범위 : 3306)  
    소스 : 직접 IP 입력 또는 내 IP 선택  
 6) 저장  
+```
