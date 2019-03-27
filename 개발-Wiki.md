@@ -29,6 +29,7 @@ assetsRoot : ... __dirname, '../../src/main/resources/static')
 ```
 9. npm run dev 실행하면 frontend 에 있는 파일을 webpack이 .vue 파일로 만들어줌(?)
 10. File > Settings > Plugins 에서 Vue.js 검색 후 install 하면 .vue 파일도 syntax highlight 적용됨
+11. Terminal에서 npm run build 후 npm start 하면 됨
 
 # 3. AWS 관련
 1. AWS RDS 왜 장소 바꿔서 다시 접근하면 안 될까? (MySQL Workbench 10006 에러 발생)  
